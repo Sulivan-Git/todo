@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📋 Sistema de Gerenciamento de Tarefas</h1>
+  </header>
+
+  <main>
+    <!-- Formulário -->
+    <section id="form-section">
+      <form id="task-form">
+        <input type="text" id="title" placeholder="Título da tarefa" required>
+        <textarea id="description" placeholder="Descrição"></textarea>
+        <button type="submit">➕ Adicionar</button>
+      </form>
+    </section>
+
+    <!-- Filtros -->
+    <section id="filter-section">
+      <button data-filter="all">Todas</button>
+      <button data-filter="pending">Pendentes</button>
+      <button data-filter="done">Concluídas</button>
+    </section>
+
+    <!-- Lista -->
+    <section id="list-section">
+      <ul id="task-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
